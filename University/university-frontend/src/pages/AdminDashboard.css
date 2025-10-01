@@ -1,0 +1,60 @@
+
+.admin-dashboard-container { display: flex; min-height: 100vh; background-color: #f0f2f5; }
+.admin-sidebar { width: 260px; background-color: #0c1c5e; color: white; display: flex; flex-direction: column; }
+.sidebar-header { padding: 20px; text-align: center; background-color: #0f172a; }
+.admin-nav { flex-grow: 1; padding: 15px 0; }
+.admin-nav button {
+  display: block; width: 100%; padding: 15px 20px; background: none; border: none;
+  color: #cbd5e1; text-align: left; font-size: 1rem; cursor: pointer;
+  border-left: 3px solid transparent; transition: all 0.3s ease;
+}
+.admin-nav button:hover { background-color: #ca7104; color: white; }
+.admin-nav button.active { background-color: #ca7104; color: white; border-left-color: #ffffff;}
+.logout-button {
+  padding: 15px; background-color: #dc2626; color: white; border: none;
+  cursor: pointer; font-weight: bold; margin: 15px; border-radius: 8px;
+}
+.admin-main-content { flex-grow: 1; padding: 30px; overflow-x: auto; }
+.admin-view-container { background: white; padding: 30px; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.05); }
+.view-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 25px; }
+.view-header h3 { margin: 0; font-size: 1.8rem; color: #1e293b; }
+.header-actions { display: flex; gap: 10px; }
+.header-actions button, .create-btn {
+    display: flex; align-items: center; gap: 8px; padding: 8px 16px;
+    border: none; border-radius: 6px; cursor: pointer; font-size: 0.9rem; font-weight: 500;
+}
+.create-btn { background-color: #0ea5e9; color: white; }
+.timetable-btn { background-color: #8b5cf6; color: white; }
+.data-table { width: 100%; border-collapse: collapse; }
+.data-table th, .data-table td { padding: 12px 15px; border-bottom: 1px solid #e2e8f0; text-align: left; }
+.data-table th { background-color: #f8fafc; font-size: 0.8rem; text-transform: uppercase; color: #64748b; }
+.actions-cell { display: flex; gap: 10px; }
+.actions-cell button {
+  display: flex; align-items: center; gap: 5px; padding: 6px 12px;
+  border: none; border-radius: 6px; cursor: pointer; font-size: 0.9rem;
+}
+.edit-btn { background-color: #f59e0b; color: white; }
+.delete-btn { background-color: #ef4444; color: white; }
+.approve-btn { background-color: #22c55e; color: white; }
+.disapprove-btn { background-color: #ef4444; color: white; }
+.status-pending { color: #f59e0b; font-weight: bold; }
+.status-approved { color: #22c55e; font-weight: bold; }
+.status-disapproved { color: #ef4444; font-weight: bold; }
+
+/* Modal Styles */
+.modal-backdrop { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(0, 0, 0, 0.6); display: flex; justify-content: center; align-items: center; z-index: 1000; }
+.modal-content { background-color: white; padding: 25px; border-radius: 10px; width: 100%; max-width: 600px; max-height: 90vh; overflow-y: auto; position: relative; }
+.modal-content h4 { font-size: 1.5rem; margin-bottom: 20px; color: #1e293b; }
+.modal-close-btn { position: absolute; top: 15px; right: 15px; background: none; border: none; cursor: pointer; color: #94a3b8; }
+.modal-form { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+.form-group { display: flex; flex-direction: column; }
+.form-group.full-width { grid-column: span 2; }
+.form-group label { margin-bottom: 5px; font-size: 0.9rem; color: #475569; }
+.form-group input, .form-group select { padding: 10px; border: 1px solid #cbd5e1; border-radius: 6px; }
+.modal-actions { display: flex; justify-content: flex-end; gap: 10px; margin-top: 20px; grid-column: span 2; }
+.modal-actions button { padding: 10px 20px; border-radius: 6px; border: none; cursor: pointer; font-weight: 500; }
+.submit-btn { background-color: #0ea5e9; color: white; }
+.cancel-btn { background-color: #e2e8f0; color: #475569; }
+.timetable-slots { display: flex; flex-direction: column; gap: 10px; margin: 15px 0; }
+.slot-row { display: grid; grid-template-columns: 1fr 1fr 2fr; gap: 10px; }
+.add-slot-btn { background: none; border: 1px dashed #0ea5e9; color: #0ea5e9; padding: 8px; border-radius: 6px; cursor: pointer; margin-top: 10px; }

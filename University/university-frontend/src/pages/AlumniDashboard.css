@@ -1,0 +1,39 @@
+
+.dashboard-container { display: flex; min-height: 100vh; background-color: #fff; }
+.sidebar {
+  width: 280px; background-color: #0c1c5e; /* A neutral, professional gray */
+  color: white; padding: 20px; display: flex; flex-direction: column;
+}
+.sidebar-header { background-color:#ca7104;text-align: center; margin-bottom: 30px; }
+.sidebar-header h2 { margin: 0; font-size: 1.5rem; }
+.sidebar-header p { margin: 5px 0 0; font-size: 0.9rem; opacity: 0.7; }
+.alumni-nav { display: flex; flex-direction: column; gap: 10px; flex-grow: 1; }
+.alumni-nav button {
+  background-color: #03003e; border: none; color: white; padding: 15px;
+  border-radius: 8px; cursor: pointer; text-align: left; font-size: 1rem;
+  transition: background-color 0.3s ease;
+}
+.alumni-nav button:hover { background-color: #ca7104; }
+.alumni-nav button.active{ background-color: #03003e; }
+.logout-button {
+  margin-top: 20px; background-color: #e53e3e; color: white; border: none;
+  padding: 12px; border-radius: 8px; cursor: pointer; width: 100%; font-weight: bold;
+}
+.main-content { flex-grow: 1; padding: 40px; overflow-y: auto; background-color: #f7fafc; }
+.view-container {
+  background-color: #ffffff; padding: 30px; border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+.view-container h3 {
+  margin-top: 0; font-size: 1.8rem; color: #2d3748;
+  border-bottom: 2px solid #e2e8f0; padding-bottom: 10px; margin-bottom: 20px;
+}
+.profile-details p { font-size: 1.1rem; line-height: 1.8; color: #4a5568; }
+.profile-details strong { color: #1a202c; margin-right: 10px; }
+.update-btn {
+    background-color: #4299e1; color: white; border: none; padding: 10px 20px;
+    border-radius: 8px; cursor: pointer; margin-top: 20px; font-weight: bold;
+}
+.user-table { width: 100%; border-collapse: collapse; }
+.user-table th, .user-table td { padding: 12px; border: 1px solid #e2e8f0; text-align: left; }
+.user-table th { background-color: #edf2f7; }
